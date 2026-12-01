@@ -1,7 +1,16 @@
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-truth-enb.svg" alt="Truth ENB: Clean-room ENBSeries preset, native camera bridge, and C++23 references." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/superframe">Superframe (The Playground)</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
+
 # Truth ENB
-
-<img src="docs/art/truth-enb-header.svg" alt="Truth ENB, an ENB preset for Skyrim with a native runtime that feeds it the camera. Resolve the camera, or draw nothing that pretends to be one.">
-
 Truth ENB contains a Truth-owned rendering vertical slice: a production
 ENBSeries effect, a small native camera bridge, and C++23 CPU references for
 the original atmosphere, cloud, aurora, exposure, and tone systems.
@@ -271,3 +280,11 @@ under the MIT License. The optional `tools/sky-mesh` source is separately
 GPL-3.0-or-later and is excluded from the runtime ZIP. ENBSeries, Address
 Library, Bethesda assets, the sky-mesh tool, and generated meshes are not part
 of the MIT public archive.
+
+
+<details>
+<summary>Legacy header plate (retained for repo-art CI check)</summary>
+
+<img src="docs/art/truth-enb-header.svg" alt="Truth ENB legacy header plate" width="100%">
+
+</details>
